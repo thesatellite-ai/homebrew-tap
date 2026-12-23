@@ -5,20 +5,20 @@
 class Lore < Formula
   desc "Local-first knowledge & context store for AI coding agents"
   homepage "https://github.com/thesatellite-ai/lore"
-  version "0.1.111"
+  version "0.1.112"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/thesatellite-ai/lore/releases/download/v0.1.111/lore_darwin_amd64.tar.gz"
-      sha256 "d5b80e1859bbc6b1eb16638d2ac1af2da8381c0d630973e6d45862d04316381d"
+      url "https://github.com/thesatellite-ai/lore/releases/download/v0.1.112/lore_darwin_amd64.tar.gz"
+      sha256 "50f5ab6b6ae6627130dc7ce068d1977599add4f9abd9538599784bf927be5fff"
 
       def install
         bin.install "lore"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/thesatellite-ai/lore/releases/download/v0.1.111/lore_darwin_arm64.tar.gz"
-      sha256 "d59b2e29ee739cf0659a48e2c59a058486c551135ae919f4e63c070f3c2248fc"
+      url "https://github.com/thesatellite-ai/lore/releases/download/v0.1.112/lore_darwin_arm64.tar.gz"
+      sha256 "e944506b07537291c211afd7a0eac2f63f79a0d5624d62f906433354414b3319"
 
       def install
         bin.install "lore"
@@ -28,15 +28,15 @@ class Lore < Formula
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://github.com/thesatellite-ai/lore/releases/download/v0.1.111/lore_linux_amd64.tar.gz"
-      sha256 "f2725e5e11b0d8f90a6fb54782f4cb18b27a8411e52299e9c9ad2b1ac6b75124"
+      url "https://github.com/thesatellite-ai/lore/releases/download/v0.1.112/lore_linux_amd64.tar.gz"
+      sha256 "2725907de059011dacdcbaa0c7edcc5f0e80028c65106d1943dd1a91dd776c4f"
       def install
         bin.install "lore"
       end
     end
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://github.com/thesatellite-ai/lore/releases/download/v0.1.111/lore_linux_arm64.tar.gz"
-      sha256 "58890fd254874210476c799235f635d748d81c6fb34d2c34f3248625dc8f6af5"
+      url "https://github.com/thesatellite-ai/lore/releases/download/v0.1.112/lore_linux_arm64.tar.gz"
+      sha256 "2e5ff2c010236ced74a53296441d0c53705b2cbbd0c5633a0edcd082082c633b"
       def install
         bin.install "lore"
       end
